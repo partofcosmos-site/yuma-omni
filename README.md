@@ -1,15 +1,14 @@
-# Yuma Omni (Public Releases)
+# Yuma Omni
 
-**Yuma Omni** is a fast, clean, low-RAM Android YouTube Music & media player built for smooth playback, instant search, and reliable background listening.
+Public APK releases for Yuma Omni, a lightweight Android YouTube Music and media player.
 
-## Latest Release: `v1.5.4`
+## Download
+Get the latest signed APK from [Releases](https://github.com/partofcosmos-site/yuma-omni/releases).
 
-Download the signed APK directly from the **[Releases](https://github.com/partofcosmos-site/yuma-omni/releases)** page and install it on Android.
+## Recent changes
+- **v1.5.4 (`vc=28`)**: Releases hardware video codecs and buffers on `ON_STOP` to stop Android 14-17 from killing playback in the background for low memory.
+- **v1.5.3 (`vc=27`)**: Fixes HTTP 400 `INVALID_ARGUMENT` search errors with locale cleanup and anonymous fallback; removes stuck loading shimmers.
+- **v1.5.2 (`vc=26`)**: Serializes InnerTube requests (`Semaphore(1)`) with sequential failover so tracks start faster.
 
-### Recent Highlights
-- **v1.5.4 (`vc=28`)** *(rolling out)*: Releases hardware video codecs & buffers on `ON_STOP` to eliminate background `LOW_MEMORY` kills on Android 14–17.
-- **v1.5.3 (`vc=27`)**: Fixes YouTube Music search HTTP 400 `INVALID_ARGUMENT` via locale sanitization and clean anonymous fallback; removes infinite shimmer states.
-- **v1.5.2 (`vc=26`)**: Eliminates concurrent InnerTube request storms (`Semaphore(1)` + sequential client failover) for instant track startup.
-
-### Side-by-Side Installation
-This public release uses its own package ID (`re.muwmix.yumaplayer.omni.debug`) so it installs cleanly side-by-side alongside standard YouTube Music or other players without conflicts.
+## Side-by-side install
+Uses package ID `re.muwmix.yumaplayer.omni.debug`, so you can install it alongside regular YouTube Music or other players without conflicts.
